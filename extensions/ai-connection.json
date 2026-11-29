@@ -25,5 +25,7 @@
   "sha256": "9eeb27774ef42a32ee6859fc0ca18290765434beab5676af54aede09eba8e78f",
   "comes_with_tensela": false,
   "added": "2026-11-24",
-  "updated": "2026-11-30"
+  "updated": "2026-11-29",
+  "image": "images/ai-connection.png",
+  "icon": "icons/ai-connection.svg"
 }

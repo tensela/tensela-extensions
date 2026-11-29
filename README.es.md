@@ -22,6 +22,25 @@ archivo…**).
 3. Un pull request con ese archivo. La revisión automática corre sola (`tools/catalogue.py check --download`: el
    `.zip` es el que dice su huella, y su ficha coincide con su archivo). Después lo revisa una persona.
 
+## Su imagen y su ícono
+
+Para que todas las tarjetas del catálogo se vean parejas sin que nadie tenga que ser diseñador, la imagen se hace con
+la misma Tensela, con el mismo comando para todos:
+
+```bash
+tensela ejemplo-de-mi-extension.tela --png images/mi-extension.png --size 1200x675
+```
+
+Un proyecto que muestre lo que hace la extensión, con su estilo y su fondo de siempre: 1200 × 675 px, como mucho
+400 KB.
+
+El **ícono** se dibuja con líneas en la grilla de 24, como los íconos de la app: `icons/mi-extension.svg`, con
+`viewBox="0 0 24 24"`, solo trazos, líneas, círculos y rectángulos (sin colores: los pone el sitio), como mucho 4 KB.
+Si tu extensión ya tiene un ícono propio en Tensela, usa el mismo.
+
+Pon los dos archivos en el pull request; `tools/catalogue.py entry` los nombra en su archivo si ya están ahí
+(`"image"` e `"icon"`). Los dos son opcionales, pero una tarjeta con imagen se encuentra mucho más fácil.
+
 ## Qué se revisa
 
 - **Su código es público**, y el `.zip` tiene lo que dice ese código.

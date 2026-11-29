@@ -7,6 +7,11 @@
     python tools/catalogue.py build <catalogue.json>                     all of them in one file, for the site
 
 Only the standard library: it runs anywhere, also in the review of each pull request (.github/workflows/check.yml).
+
+Each extension may bring its picture and its icon, beside its file: images/<id>.png (1200 × 675 px, made with Tensela
+itself: `tensela project.tela --png images/<id>.png --size 1200x675`) and icons/<id>.svg (lines on the 24 grid, as the
+icons of the app); its file names them in «image» and «icon». They are checked here: the size, the weight, and that
+the icon is only a drawing (nothing that runs, nothing from elsewhere).
 """
 from __future__ import annotations
 
@@ -27,6 +32,12 @@ PERMISSIONS = ("network", "files", "programs", "local")
 LANGUAGES = ("en", "es")
 _ID = re.compile(r"^[a-z][a-z0-9-]{1,39}$")
 _SHA = re.compile(r"^[0-9a-f]{64}$")
+IMAGE_SIZE = (1200, 675)
+IMAGE_MOST = 400 * 1024
+ICON_MOST = 4 * 1024
+#: What an icon cannot have: it is drawn on the site as it is, so only lines and shapes.
+_ICON_NOT = re.compile(r"<\s*(script|foreignObject|image|iframe|use|style|a)\b|\son\w+\s*=|(href|src)\s*=|url\s*\(|"
+                       r"<!ENTITY|<!DOCTYPE", re.I)
 
 
 def card_of(archive: Path) -> dict:
@@ -62,7 +73,53 @@ def entry(archive: Path, download: str) -> dict:
             "permissions": permissions, "website": str(card.get("website", "")),
             "issues": str(card.get("issues", "")), "source": str(card.get("source", "")),
             "download": download, "sha256": hashlib.sha256(archive.read_bytes()).hexdigest(),
-            "comes_with_tensela": False, "added": today, "updated": today}
+            "comes_with_tensela": False, "added": today, "updated": today, **art(str(card.get("id", "")))}
+
+
+def art(ext_id: str) -> dict:
+    """«image» and «icon» of an entry, when their files are already in images/ and icons/."""
+    found = {}
+    if (HERE / "images" / f"{ext_id}.png").is_file():
+        found["image"] = f"images/{ext_id}.png"
+    if (HERE / "icons" / f"{ext_id}.svg").is_file():
+        found["icon"] = f"icons/{ext_id}.svg"
+    return found
+
+
+def png_size(path: Path) -> tuple[int, int] | None:
+    """The width and height of a PNG, from its header (None if it is not one)."""
+    head = path.read_bytes()[:24]
+    if head[:8] != b"\x89PNG\r\n\x1a\n" or head[12:16] != b"IHDR":
+        return None
+    return int.from_bytes(head[16:20], "big"), int.from_bytes(head[20:24], "big")
+
+
+def art_problems(data: dict, name: str) -> list[str]:
+    found = []
+    ext_id = data.get("id", "")
+    if data.get("image"):
+        path = HERE / str(data["image"])
+        if data["image"] != f"images/{ext_id}.png" or not path.is_file():
+            found.append(f"{name}: «image» must be images/{ext_id}.png, and the file must be there")
+        else:
+            size = png_size(path)
+            if size != IMAGE_SIZE:
+                found.append(f"{name}: its image must be a PNG of {IMAGE_SIZE[0]} × {IMAGE_SIZE[1]} px (it is {size})")
+            if path.stat().st_size > IMAGE_MOST:
+                found.append(f"{name}: its image weighs more than {IMAGE_MOST // 1024} KB")
+    if data.get("icon"):
+        path = HERE / str(data["icon"])
+        if data["icon"] != f"icons/{ext_id}.svg" or not path.is_file():
+            found.append(f"{name}: «icon» must be icons/{ext_id}.svg, and the file must be there")
+        else:
+            text = path.read_text(encoding="utf-8", errors="replace")
+            if path.stat().st_size > ICON_MOST:
+                found.append(f"{name}: its icon weighs more than {ICON_MOST // 1024} KB")
+            if not re.search(r'viewBox\s*=\s*"0 0 24 24"', text):
+                found.append(f"{name}: its icon must be drawn on the 24 grid (viewBox=\"0 0 24 24\")")
+            if _ICON_NOT.search(text):
+                found.append(f"{name}: its icon can only have lines and shapes (no scripts, styles, links or images)")
+    return found
 
 
 def problems(data: dict, name: str) -> list[str]:
@@ -85,7 +142,7 @@ def problems(data: dict, name: str) -> list[str]:
             found.append(f"{name}: it has no «download» (the address of its .zip)")
         if not _SHA.match(str(data.get("sha256", ""))):
             found.append(f"{name}: «sha256» must be the 64 hexadecimal digits of the fingerprint of its .zip")
-    return found
+    return found + art_problems(data, name)
 
 
 def check(download: bool) -> int:

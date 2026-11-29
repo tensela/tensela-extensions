@@ -20,5 +20,7 @@
   "sha256": "",
   "comes_with_tensela": true,
   "added": "2026-11-24",
-  "updated": "2026-11-24"
+  "updated": "2026-11-24",
+  "image": "images/animation.png",
+  "icon": "icons/animation.svg"
 }

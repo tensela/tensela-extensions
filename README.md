@@ -20,6 +20,24 @@ file…**). [En español](README.es.md).
 3. A pull request with that file. The check runs by itself (`tools/catalogue.py check --download`: the `.zip` is the
    one its fingerprint says, and its card agrees with its file). Then a person reviews it.
 
+## Its picture and its icon
+
+So that every card of the catalogue looks alike without anyone being a designer, the picture is made with Tensela
+itself, with the same command for everyone:
+
+```bash
+tensela my-extension-example.tela --png images/my-extension.png --size 1200x675
+```
+
+A project that shows what the extension does, with its usual style and background: 1200 × 675 px, at most 400 KB.
+
+The **icon** is drawn with lines on the 24 grid, like the icons of the app: `icons/my-extension.svg`, with
+`viewBox="0 0 24 24"`, only paths, lines, circles and rectangles (no colours: the site gives them), at most 4 KB.
+If your extension already has an icon of its own in Tensela, use the same one.
+
+Put both files in the pull request; `tools/catalogue.py entry` names them in its file when they are already there
+(`"image"` and `"icon"`). Both are optional, but a card with a picture is found much more easily.
+
 ## What is reviewed
 
 - **Its code is public**, and the `.zip` has what that code says.
