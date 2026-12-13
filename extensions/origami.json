@@ -1,0 +1,26 @@
+{
+  "id": "origami",
+  "name": {
+    "en": "Origami",
+    "es": "Origami"
+  },
+  "description": {
+    "en": "The classic folding patterns, parametric and folding with a slider: for kinetic facades, folded roofs, vaults, screens and lamps. Flat, folded up to its moment, and its creases as mountains and valleys for the cutting file.",
+    "es": "Los patrones de plegado clásicos, paramétricos y plegándose con un deslizador: para fachadas cinéticas, cubiertas plegadas, bóvedas, pantallas y lámparas. Planos, plegados hasta su instante, y sus pliegues como montes y valles para el archivo de corte."
+  },
+  "version": "0.1.0",
+  "author": "Tensela",
+  "licence": "GPL-3.0-or-later",
+  "tensela": "1.1",
+  "permissions": {},
+  "website": "https://tensela.com/manual/extensions/origami/",
+  "issues": "https://github.com/tensela/tensela/issues",
+  "source": "https://github.com/tensela/tensela/tree/main/extensions/origami",
+  "download": "https://github.com/tensela/tensela/releases/download/origami-v0.1.0/origami-0.1.0.zip",
+  "sha256": "781742f5a2000582a7b03ca0f80045d6003919429d7709fbcd7cfe5919151284",
+  "comes_with_tensela": false,
+  "added": "2026-12-13",
+  "updated": "2026-12-13",
+  "image": "images/origami.png",
+  "icon": "icons/origami.svg"
+}
