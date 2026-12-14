@@ -1,0 +1,26 @@
+{
+  "id": "scaffold",
+  "name": {
+    "en": "Scaffold",
+    "es": "Andamio"
+  },
+  "description": {
+    "en": "The multidirectional scaffold as a material of design: it fills a volume, follows a plan or stands in front of a wall, its bays fitted to the lengths that exist, and gives its pieces to see, to give body to, or to count. For fair pavilions, stages, stands, grandstands and temporary facades.",
+    "es": "El andamio multidireccional como material de proyecto: llena un volumen, sigue una planta o se para frente a un muro, con sus vanos ajustados a los largos que existen, y da sus piezas para ver, para darles cuerpo o para contarlas. Para pabellones de feria, escenarios, stands, gradas y fachadas provisorias."
+  },
+  "version": "0.1.0",
+  "author": "Tensela",
+  "licence": "GPL-3.0-or-later",
+  "tensela": "1.1",
+  "permissions": {},
+  "website": "https://tensela.com/manual/extensions/scaffold/",
+  "issues": "https://github.com/tensela/tensela/issues",
+  "source": "https://github.com/tensela/tensela/tree/main/extensions/scaffold",
+  "download": "https://github.com/tensela/tensela/releases/download/scaffold-v0.1.0/scaffold-0.1.0.zip",
+  "sha256": "5623014542844e7f0f9bc3d4dfdd0d42113a13dbeb43f4654d21f5b6f7c1ed94",
+  "comes_with_tensela": false,
+  "added": "2026-12-14",
+  "updated": "2026-12-14",
+  "image": "images/scaffold.png",
+  "icon": "icons/scaffold.svg"
+}
