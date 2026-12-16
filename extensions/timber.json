@@ -1,0 +1,26 @@
+{
+  "id": "timber",
+  "name": {
+    "en": "Timber",
+    "es": "Madera"
+  },
+  "description": {
+    "en": "Houses of timber as a material of design: light timber frame walls on a plan, with their openings and sheathing, split into workshop panels with their assembly drawings; floors of joists on them; and walls, slabs and roofs in CLT panels. In the sections and lengths that are sold, with its list of pieces in m³ and each piece to IFC.",
+    "es": "Las casas de madera como material de proyecto: muros de entramado ligero sobre una planta, con sus vanos y su placa, partidos en paneles de taller con sus planos de armado; entrepisos de viguetas encima; y muros, losas y techos en paneles CLT. En las escuadrías y los largos que se venden, con su lista de piezas en m³ y cada pieza a IFC."
+  },
+  "version": "0.1.0",
+  "author": "Tensela",
+  "licence": "GPL-3.0-or-later",
+  "tensela": "1.1",
+  "permissions": {},
+  "website": "https://tensela.com/manual/extensions/timber/",
+  "issues": "https://github.com/tensela/tensela/issues",
+  "source": "https://github.com/tensela/tensela/tree/main/extensions/timber",
+  "download": "https://github.com/tensela/tensela/releases/download/timber-v0.1.0/timber-0.1.0.zip",
+  "sha256": "cf1dc0dce3b11fc190fd6a36839e7fc9a05a1fdd19791db02f23f8b17bd32ba8",
+  "comes_with_tensela": false,
+  "added": "2026-12-17",
+  "updated": "2026-12-17",
+  "image": "images/timber.png",
+  "icon": "icons/timber.svg"
+}
