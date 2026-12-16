@@ -19,8 +19,8 @@
   "download": "https://github.com/tensela/tensela/releases/download/timber-v0.1.0/timber-0.1.0.zip",
   "sha256": "cf1dc0dce3b11fc190fd6a36839e7fc9a05a1fdd19791db02f23f8b17bd32ba8",
   "comes_with_tensela": false,
-  "added": "2026-12-17",
-  "updated": "2026-12-17",
+  "added": "2026-12-16",
+  "updated": "2026-12-16",
   "image": "images/timber.png",
   "icon": "icons/timber.svg"
 }
