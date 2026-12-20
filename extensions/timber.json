@@ -5,10 +5,10 @@
     "es": "Madera"
   },
   "description": {
-    "en": "Houses of timber as a material of design: light timber frame walls on a plan, with their openings and sheathing, split into workshop panels with their assembly drawings; floors of joists on them; and walls, slabs and roofs in CLT panels. In the sections and lengths that are sold, with its list of pieces in m³ and each piece to IFC.",
-    "es": "Las casas de madera como material de proyecto: muros de entramado ligero sobre una planta, con sus vanos y su placa, partidos en paneles de taller con sus planos de armado; entrepisos de viguetas encima; y muros, losas y techos en paneles CLT. En las escuadrías y los largos que se venden, con su lista de piezas en m³ y cada pieza a IFC."
+    "en": "Houses of timber as a material of design: light timber frame walls on a plan, with their openings and sheathing, split into workshop panels with their assembly drawings; floors of joists on them; roofs on any plan, in rafters or trusses, with skylights, dormers and purlins; and walls, slabs and roofs in CLT panels. In the sections and lengths that are sold, with its list of pieces in m³ and each piece to IFC.",
+    "es": "Las casas de madera como material de proyecto: muros de entramado ligero sobre una planta, con sus vanos y su placa, partidos en paneles de taller con sus planos de armado; entrepisos de viguetas encima; techos sobre cualquier planta, en cabios o en cerchas, con lucernarios, buhardillas y correas; y muros, losas y techos en paneles CLT. En las escuadrías y los largos que se venden, con su lista de piezas en m³ y cada pieza a IFC."
   },
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": "Tensela",
   "licence": "GPL-3.0-or-later",
   "tensela": "1.1",
@@ -16,11 +16,11 @@
   "website": "https://tensela.com/manual/extensions/timber/",
   "issues": "https://github.com/tensela/tensela/issues",
   "source": "https://github.com/tensela/tensela/tree/main/extensions/timber",
-  "download": "https://github.com/tensela/tensela/releases/download/timber-v0.1.0/timber-0.1.0.zip",
-  "sha256": "cf1dc0dce3b11fc190fd6a36839e7fc9a05a1fdd19791db02f23f8b17bd32ba8",
+  "download": "https://github.com/tensela/tensela/releases/download/timber-v0.2.0/timber-0.2.0.zip",
+  "sha256": "619bfd465467b4c14b30edf189915ceefaeb8ec67c2c92a9574c68303914e296",
   "comes_with_tensela": false,
   "added": "2026-12-16",
-  "updated": "2026-12-16",
+  "updated": "2026-12-20",
   "image": "images/timber.png",
   "icon": "icons/timber.svg"
 }
