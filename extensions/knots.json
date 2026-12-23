@@ -1,0 +1,26 @@
+{
+  "id": "knots",
+  "name": {
+    "en": "Knots and famous surfaces",
+    "es": "Nudos y superficies famosas"
+  },
+  "description": {
+    "en": "A sculpture, a panelled roof or a lattice wall, from the shapes of mathematics that have a name of their own: knots and crossed rings, as curves or ribbons; the famous surfaces (Möbius, Klein, the catenoid, the helicoid), for a Grid or for steps; and the gyroid and its kin, as a closed sheet, ready to print.",
+    "es": "Una escultura, una cubierta en paneles o un muro celosía, a partir de las formas de la matemática que tienen nombre propio: nudos y anillos cruzados, como curvas o cintas; las superficies famosas (Möbius, Klein, el catenoide, el helicoide), para una Retícula o unos escalones; y el giroide y sus parientes, como una lámina cerrada, lista para imprimir."
+  },
+  "version": "1.0.0",
+  "author": "Tensela",
+  "licence": "GPL-3.0-or-later",
+  "tensela": "1.1",
+  "permissions": {},
+  "website": "https://tensela.com/manual/extensions/knots/",
+  "issues": "https://github.com/tensela/tensela/issues",
+  "source": "https://github.com/tensela/tensela/tree/main/src/tensela/bundled_extensions/knots",
+  "download": "",
+  "sha256": "",
+  "comes_with_tensela": true,
+  "added": "2026-12-21",
+  "updated": "2026-12-22",
+  "image": "images/knots.png",
+  "icon": "icons/knots.svg"
+}
