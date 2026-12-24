@@ -8,7 +8,7 @@
     "en": "The boxes a printer or an online shop asks for, by their code: from the measures of what has to go in, the die-cut blank ready for the cutting file, the box folding in 3D and the dieline for the printer.",
     "es": "Las cajas que pide una imprenta o una tienda en línea, por su código: desde las medidas de lo que tiene que entrar, el troquel listo para el archivo de corte, la caja plegándose en 3D y el troquel para la imprenta."
   },
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Tensela",
   "licence": "GPL-3.0-or-later",
   "tensela": "1.0",
@@ -16,11 +16,11 @@
   "website": "https://tensela.com/manual/extensions/packaging/",
   "issues": "https://github.com/tensela/tensela/issues",
   "source": "https://github.com/tensela/tensela/tree/main/extensions/packaging",
-  "download": "https://github.com/tensela/tensela/releases/download/packaging-v0.1.0/packaging-0.1.0.zip",
-  "sha256": "4d3330bdccb91731a2349af0d03f4eb932794d86022d0cad26c4c987d656b1f5",
+  "download": "https://github.com/tensela/tensela/releases/download/packaging-v0.1.1/packaging-0.1.1.zip",
+  "sha256": "0accb8d930386db5650582b816ba9a141626ed0bac8faecb5cf319bf820c4e9a",
   "comes_with_tensela": false,
   "added": "2026-12-04",
-  "updated": "2026-12-04",
+  "updated": "2026-12-24",
   "image": "images/packaging.png",
   "icon": "icons/packaging.svg"
 }
